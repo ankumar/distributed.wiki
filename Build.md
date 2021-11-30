@@ -9,6 +9,8 @@
 > It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
 
+  - **“4+1”** - [The “4+1” View Model of Software Architecture](https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf)
+
 [2. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
   - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
   - **Next** - https://octo.github.com/
