@@ -4,6 +4,8 @@
 
 # Architecture Decision Records (ADRs)
 
+https://martinfowler.com/articles/scaling-architecture-conversationally.html
+
 1. Model-Based Development
 
 > It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
