@@ -1,4 +1,4 @@
-## References & Evolving Context, Exponential growth of Nodes/Edges:
+References & Evolving Context, Exponential growth of Nodes/Edges:
 
 1. **Companies:**
 - Apple, Stripe, Meta <-> +[AWS](https://aws.amazon.com/solutions/case-studies) 
