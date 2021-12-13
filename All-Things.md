@@ -10,6 +10,9 @@ References & Evolving Context, Exponential growth of Nodes/Edges:
 - SpaceX/STARLINK <-> +GCP
 
 2. **Infrastructure:**
+- Stateless & Stateful Apps
+- Synchronous, Serving System 
+- Asynchronous, Event Driven System
 - Global Load Balancing, DNS-based & SDN Anycast
 - Caching & CDN
 - CAP Theorem
