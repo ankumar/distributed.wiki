@@ -61,6 +61,7 @@ Example Infrastructure:
 
 **1. Publications:**
 
+* [Deployment Archetypes for Cloud Applications](https://arxiv.org/abs/2105.00560)
 * [Considerations for Mandating Open Interfaces](https://www.internetsociety.org/resources/doc/2020/white-paper-considerations-for-mandating-open-interfaces/)
 * [100 Year Study on AI released its 2021 Report](https://ai100.stanford.edu/)
 * [Our Journey towards Data-Centric AI: A Retrospective](https://ai.stanford.edu/blog/data-centric-ai-retrospective/)
