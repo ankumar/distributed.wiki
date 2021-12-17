@@ -155,6 +155,7 @@ Managing state - one of the hardest problem in distributed systems
   * [OpenMetadata](https://docs.open-metadata.org/openmetadata/schemas)
 
 * Things & More:
+  * [The first open core platform for building and running distributed, continuous intelligence applications](https://www.swim.ai/products/)
   * [Azure opendigitaltwins](https://github.com/Azure/opendigitaltwins-building)
   * [AWS IoT Things Graph](https://docs.aws.amazon.com/thingsgraph/latest/ug/iot-tg-whatis.html)
   * [Google Digital Buildings](https://google.github.io/digitalbuildings/)
